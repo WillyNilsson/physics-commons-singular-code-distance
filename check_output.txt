@@ -1,0 +1,7 @@
+Quaternion spin example: degree 2; first nonscalar witness at two copies.
+SU(4) exterior-square example: eventual distance 2 from a one-copy full-space witness.
+SU(4) singular adjoint ray: eventual distance 2 from a one-copy full-space witness.
+Explicit projected tensors agree at N=2 and 3 (two vectors, all 16 characters).
+Uniform all-character certificate for N >= 47: vectors 1,2; overlap <= 6/7; leading separation 112736/480249, subleading bound 61207/480249/N.
+Separately verified 705 earlier nontrivial code sectors by exact arithmetic.
+Every sector that encodes a qubit on this ray has collective detection distance 2.
